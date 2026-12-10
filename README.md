@@ -1,16 +1,17 @@
 # TESCII
 
-An open-source text to ascii art convertor made in go. 
-
-### Techs:
-
-**Language:** Go
-
-**Libs:** Banner and screen
+An open-source text to ascii art convertor, now in nim! 
 
 ### Installation
 
-Dependencies: Go
 ```
-go install github.com/SlibProg/tescii/
+curl -L -o ~/.local/bin/tescii https://raw.githubusercontent.com/SlibProg/tescii/nim/tescii
+```
+
+### Compiling
+
+Depedencies: Nim
+
+```
+nim c -r tescii.nim
 ```
