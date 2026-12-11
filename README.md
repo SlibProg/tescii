@@ -2,6 +2,8 @@
 
 An open-source text to ascii art convertor, now in nim! 
 
+For now, only the alphabet, numbers, and: ! . ? are supported.
+
 ### Installation
 
 ```
