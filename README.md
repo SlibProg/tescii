@@ -8,6 +8,7 @@ For now, only the alphabet, numbers, and: ! . ? are supported.
 
 ```
 curl -L -o ~/.local/bin/tescii https://raw.githubusercontent.com/SlibProg/tescii/nim/tescii
+chmod +x ~.local/bin/tescii
 ```
 
 ### Compiling
