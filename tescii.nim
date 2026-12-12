@@ -8,11 +8,11 @@ Options:
   -h --help     Show the help screen.
   -v --version  Show tescii version.
   -d --dot      Text to the dot ascii art
-  -s --standard Text to the standard ascii art
+  -s --square   Text to the square ascii art
   -t --hashtag  Text to the hashtag ascii art
 """
 
-let args = docopt(doc, version = "Tescii 1.1")
+let args = docopt(doc, version = "Tescii 1.11")
 
 proc dots(textc: string) =
   let a = @[" ...  ", ":   : ", "..... ", ":   : ", ":   : "]
@@ -139,7 +139,7 @@ proc dots(textc: string) =
       }
     )
 
-proc standard(textc: string) =
+proc square(textc: string) =
   let a = @[" ███  ", "█   █ ", "█████ ", "█   █ ", "█   █ "]
   let b = @["████  ", "█   █ ", "████  ", "█   █ ", "████  "]
   let c = @["█████ ", "█     ", "█     ", "█     ", "█████ "]
@@ -341,8 +341,8 @@ proc hashtag(textc: string) =
     
 if args["--dot"] and args["TEXT"]:
   dots($args["TEXT"])
-elif args["--standard"] and args["TEXT"]:
-  standard($args["TEXT"])
+elif args["--square"] and args["TEXT"]:
+  square($args["TEXT"])
 elif args["--hashtag"] and args["TEXT"]:
   hashtag($args["TEXT"])
 else:
